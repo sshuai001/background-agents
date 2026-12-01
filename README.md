@@ -350,3 +350,5 @@ built with:
 - [Claude Agent SDK](https://docs.anthropic.com/en/docs/agent-sdk) - Coding agent runtime (Claude
   Agent harness)
 - [Next.js](https://nextjs.org) - Web framework
+
+After [development setup](CONTRIBUTING.md#development-setup), run `npm test` from the repo root.
