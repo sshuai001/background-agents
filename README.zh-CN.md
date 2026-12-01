@@ -304,3 +304,5 @@ MIT
 - [Claude Agent SDK](https://docs.anthropic.com/en/docs/agent-sdk)：编程智能体运行时（Claude
   Agent 执行框架）
 - [Next.js](https://nextjs.org)：Web 框架
+
+完成[开发环境配置](CONTRIBUTING.md#development-setup)后，在仓库根目录运行 `npm test`。
